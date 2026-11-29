@@ -301,6 +301,5 @@
     "quantityItem": "&eQuantity: &6%s1%",
     "adminSeller": "&2Server",
     "adminAuctionMenu": "&r&e&lToggle admin auctions filter",
-    "punished": "&cYou were punished with the following options:",
-    "test": "Hello, World!"
+    "punished": "&cYou were punished with the following options:"
 }
